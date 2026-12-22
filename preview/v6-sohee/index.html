@@ -285,27 +285,31 @@ main{padding-top:68px}
 .wc-img{position:absolute;inset:0;background:var(--img-warranty) center/contain no-repeat}
 .wc-overlay{position:absolute;left:63.7%;top:49.6%;width:30%;transform:translate(-50%,-50%) rotate(-3deg);display:flex;justify-content:center;align-items:center}
 .wc-logo-big{display:block;width:44%;aspect-ratio:481/208;background:var(--img-logo) center/contain no-repeat;filter:drop-shadow(0 0 10px rgba(255,255,255,.3))}
-.winfo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;margin-top:22px}
-.wgrp{border:0;margin:0;padding:0;min-width:0}
-.wgrp.span2{grid-column:1/-1}
-.wgrp legend{font-size:15px;font-weight:700;color:#fff;padding:0;margin-bottom:10px;position:relative;padding-left:14px}
-.wgrp legend::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:5px;background:var(--red);transform:skewX(-18deg);box-shadow:var(--red-glow)}
-.wfields{display:grid;grid-template-columns:1fr;gap:12px}
-.wfields.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.wfield{display:flex;flex-direction:column;gap:6px;min-width:0}
-.wfield label{font-size:13.5px;font-weight:600;color:#D9D9E1}
-.wfield label i{color:var(--red);font-style:normal;margin-left:3px}
-.wfield input,.wfield select{height:48px;width:100%;border-radius:6px;border:1px solid rgba(255,255,255,.26);background:#0c0c11;color:#fff;padding:0 14px;font-size:15.5px;outline:none;transition:border-color .2s,box-shadow .2s;color-scheme:dark}
-.wfield input::placeholder{color:#70707b}
-.wfield input:focus,.wfield select:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(255,30,45,.18)}
-.wfield input[readonly]{color:#E9E9EF;background:#101016;border-color:rgba(255,255,255,.16)}
-.wfield select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer}
-.winfo-note{margin:18px 0 0;font-size:12.5px;color:#9a9aa4;line-height:1.65}
-.winfo-note a{color:#ff9aa2;border-bottom:1px dashed rgba(255,154,162,.5)}
-.wcta-wrap{display:flex;justify-content:center;padding:22px 0 40px}
-.wcta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:70px;padding:16px 50px;border-radius:8px;border:1.5px solid #ff5a66;background:linear-gradient(180deg,#ff2f3c 0%,#e01524 45%,#b90e22 100%);font-size:clamp(20px,2.1vw,28px);font-weight:800;color:#fff;letter-spacing:-.01em;box-shadow:0 0 26px rgba(255,30,45,.6),inset 0 1px 0 rgba(255,255,255,.25);transition:.25s}
-.wcta:hover{box-shadow:0 0 38px rgba(255,30,45,.92);transform:translateY(-2px)}
-.wcta i{font-style:normal;font-weight:400;margin-left:4px}
+/* WARRANTY — QUICK ACCESS (실서버 warranty.up2youfilm.com 직접 연결) */
+.wq-lead{margin:18px 0 0;font-size:15px;line-height:1.72;color:#C9C9D2}
+.wq-lead b{color:#fff;font-weight:650}
+.wq-group{margin-top:20px}
+.wq-label{display:flex;align-items:center;gap:10px;margin-bottom:10px;font-size:15px;font-weight:700;color:#fff;position:relative;padding-left:14px}
+.wq-label::before{content:"";position:absolute;left:0;top:3px;bottom:3px;width:5px;background:var(--red);transform:skewX(-18deg);box-shadow:var(--red-glow)}
+.wq-label i{font-family:'UtyDisp';font-style:italic;font-weight:700;font-size:12.5px;letter-spacing:.14em;color:var(--red)}
+.wq-label span{color:#F2F2F5}
+.wq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.wq-card{display:flex;align-items:center;gap:16px;min-height:104px;padding:18px 20px;border-radius:8px;border:1px solid rgba(255,255,255,.28);background:linear-gradient(160deg,#16161d,#0a0a0e);transition:.25s}
+.wq-card:hover{border-color:rgba(255,255,255,.7);box-shadow:0 10px 28px rgba(0,0,0,.5);transform:translateY(-2px)}
+.wq-ico{width:50px;height:50px;border-radius:10px;border:1px solid rgba(255,30,45,.55);background:linear-gradient(180deg,rgba(110,12,17,.85),rgba(48,5,8,.9));display:flex;align-items:center;justify-content:center;flex:none;box-shadow:0 0 16px rgba(255,30,45,.28)}
+.wq-ico svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.wq-txt{flex:1;min-width:0}
+.wq-txt b{display:block;font-size:clamp(18px,1.75vw,23px);font-weight:800;color:#fff;letter-spacing:-.01em;line-height:1.25;word-break:keep-all}
+.wq-txt em{display:block;font-style:normal;font-size:14px;color:#C9C9D1;margin-top:4px;line-height:1.45;word-break:keep-all}
+.wq-arrow{font-family:Arial,sans-serif;font-size:20px;color:#ff8a92;flex:none;line-height:1}
+.wq-card.wq-primary{border-color:#ff5a66;background:linear-gradient(180deg,rgba(110,12,17,.9),rgba(40,5,8,.95));box-shadow:0 0 22px rgba(255,30,45,.42),inset 0 0 22px rgba(255,30,45,.22)}
+.wq-card.wq-primary:hover{box-shadow:0 0 34px rgba(255,30,45,.8),inset 0 0 26px rgba(255,30,45,.32)}
+.wq-card.wq-primary .wq-txt em{color:#ffe2e4}
+.wq-card.wq-primary .wq-ico{background:#0a0a0e;border-color:rgba(255,255,255,.35);box-shadow:none}
+.wq-card.wq-shop{grid-column:1/-1;border-color:rgba(255,30,45,.55)}
+.wq-card.wq-shop .wq-arrow{color:#ff8a92}
+.wq-note{margin:20px 0 0;font-size:12.5px;color:#9a9aa4;line-height:1.65}
+.wq-note a{color:#ff9aa2;border-bottom:1px dashed rgba(255,154,162,.5)}
 
 /* REVIEWS */
 .rv-wrap{padding-top:24px;padding-bottom:10px}
@@ -515,8 +519,8 @@ main{padding-top:68px}
   .hero .sub{letter-spacing:.2em}
   .hero-slash{width:130px;height:100px;right:-30px;bottom:-40px}
   .hero-brand .hero-bg{background-position:66% center}
-  .hero-contact .hero-bg{--himg:var(--img-contact-mo);--grad:linear-gradient(180deg,rgba(5,5,7,.92) 0%,rgba(5,5,7,.72) 38%,rgba(5,5,7,.36) 64%,rgba(5,5,7,.5) 100%);background-position:center 32%;filter:brightness(.78) saturate(.82)}
-  .hero-contact .hero-in{padding-bottom:18px}
+  .hero-contact .hero-bg{--himg:var(--img-contact-mo);--grad:linear-gradient(180deg,rgba(5,5,7,.5) 0%,rgba(5,5,7,.12) 32%,rgba(5,5,7,.58) 62%,rgba(5,5,7,.94) 100%);background-position:center 15%;filter:brightness(.84) saturate(.86)}
+  .hero-contact .hero-in{display:flex !important;flex-direction:column;justify-content:flex-end;min-height:290px !important;padding:24px 20px 20px}
   .hero-reviews .hero-bg,.hero-rvwrite .hero-bg{background-position:72% center}
   .hero-products .hero-bg{background-position:58% center}
   .hero-tech .hero-bg{--grad:linear-gradient(180deg,rgba(5,5,7,.94) 0%,rgba(5,5,7,.72) 44%,rgba(5,5,7,.3) 100%);background-position:62% 55%}
@@ -576,11 +580,14 @@ main{padding-top:68px}
   .cv-side{padding:16px}
   .hero-warranty .hero-in{display:block !important;min-height:0;padding:34px 16px 8px}
   .wc-stage{margin:4px -4px 0}
-  .winfo-grid{grid-template-columns:1fr;gap:16px}
-  .wfields.two{grid-template-columns:1fr}
-  .wgrp.span2{grid-column:auto}
-  .wcta{width:calc(100% - 24px);min-height:60px;padding:14px 18px;font-size:19px}
-  .wcta-wrap{padding:18px 12px 30px}
+  .wq-group{margin-top:16px}
+  .wq-grid{grid-template-columns:1fr;gap:10px}
+  .wq-card{min-height:86px;padding:14px 16px;gap:12px}
+  .wq-ico{width:42px;height:42px;border-radius:8px}
+  .wq-ico svg{width:22px;height:22px}
+  .wq-txt b{font-size:18px}
+  .wq-txt em{font-size:13px}
+  .wq-note{margin-top:16px}
   .rv-stats{gap:14px;padding:4px 0 10px}
   .rv-sep{height:42px}
   .rv-stat b{font-size:36px}
@@ -672,7 +679,7 @@ main{padding-top:68px}
     <a href="#brand" data-nav="brand"><i>01</i>BRAND<em>브랜드 소개</em></a>
     <a href="#products" data-nav="products"><i>02</i>PRODUCTS<em>제품 라인업</em></a>
     <a href="#technology" data-nav="technology"><i>03</i>TECHNOLOGY<em>필름 기술력</em></a>
-    <a href="#warranty" data-nav="warranty"><i>04</i>WARRANTY<em>보증서 발급</em></a>
+    <a href="#warranty" data-nav="warranty"><i>04</i>WARRANTY<em>보증서 조회</em></a>
     <a href="#reviews" data-nav="reviews"><i>05</i>REVIEWS<em>고객 리뷰</em></a>
     <a href="#contact" data-nav="contact"><i>06</i>CONTACT<em>문의</em></a>
   </nav>
@@ -722,7 +729,7 @@ main{padding-top:68px}
       <span class="hcard-arrow" aria-hidden="true">↗</span>
     </a>
     <a class="hcard" href="#warranty" data-id="warranty">
-      <span class="hcard-in"><span class="hcard-num">04. <b>WARRANTY</b></span><span class="hcard-kr">보증서 발급</span></span>
+      <span class="hcard-in"><span class="hcard-num">04. <b>WARRANTY</b></span><span class="hcard-kr">보증서 조회</span></span>
       <span class="hcard-arrow" aria-hidden="true">↗</span>
     </a>
     <a class="hcard" href="#reviews" data-id="reviews">
@@ -846,7 +853,7 @@ main{padding-top:68px}
             <span class="bb-chip"><b>10Y</b> 전자시공보증서</span>
             <span class="bb-chip"><b>DEEP</b> 내추럴 블랙</span>
           </div>
-          <p class="bb-p">색을 더하지 않은 딥 내추럴 블랙 톤 위에, 낮은 내부 반사와 주간·야간 시인성을 함께 설계했습니다. 시공 차량에는 10년 전자시공보증서가 발급됩니다.</p>
+          <p class="bb-p">색을 더하지 않은 딥 내추럴 블랙 톤 위에, 낮은 내부 반사와 주간·야간 시인성을 함께 설계했습니다. 시공 차량에는 시공점에서 발급한 10년 전자시공보증서가 제공됩니다.</p>
           <p class="fineprint">※ 금속별 역할은 구조 이해를 위한 개념 설명이며, 층 구성과 수는 제품·등급에 따라 달라질 수 있습니다. UVR 99.9%는 기존 확인값으로 최종 공식 성적서 확정 전 참고 표기입니다.</p>
         </div>
       </div>
@@ -983,7 +990,7 @@ main{padding-top:68px}
     <div class="hero-in">
       <div class="hero-copy">
         <h1><span class="whiteg">WARRANTY</span></h1>
-        <div class="kr">보증서 발급</div>
+        <div class="kr">전자시공보증서 조회</div>
       </div>
       <div class="wc-stage" aria-hidden="true">
         <div class="wc-img"></div>
@@ -996,17 +1003,17 @@ main{padding-top:68px}
       <div class="bsec-img" data-img="wcard" role="img" aria-label="블랙 메탈 보증서 콘셉트 카드 이미지"></div>
       <div class="bsec-txt">
         <div class="pline"><span class="pnum">01 /</span><h2 class="ptitle long">WARRANTY REGISTRATION</h2></div>
-        <div class="pkr">보증서 발급 안내</div>
+        <div class="pkr">보증서 조회 안내</div>
         <div class="prule"></div>
         <div class="bsec-body">
           <p class="bb-lead">10년 보증을, 종이 대신 웹으로.</p>
-          <p class="bb-p">ATOMETAL 시공 차량에는 <b>10년 전자시공보증서</b>가 발급됩니다. 종이 보증서를 분실할 걱정 없이 웹과 모바일에서 <b>시공 차량 정보, 시공 필름·농도, 시공일, 보증 기간</b>을 조회하고 진위를 확인할 수 있습니다.</p>
+          <p class="bb-p">ATOMETAL 시공 차량에는 시공점에서 발급한 <b>10년 전자시공보증서</b>가 제공됩니다. 종이 보증서를 분실할 걱정 없이 웹과 모바일에서 <b>시공 차량 정보, 시공 필름·농도, 시공일, 보증 기간</b>을 조회하고 진위를 확인할 수 있습니다.</p>
           <ol class="bb-steps">
             <li><i>A</i><span><b>QR 스캔</b> — 보증서에 인쇄된 QR을 스캔하면 조회 페이지로 연결됩니다.</span></li>
             <li><i>B</i><span><b>보증서 번호로 진위 확인</b> — 보증서 번호(UTY-…)를 입력해 시공 기록과 진위를 확인합니다.</span></li>
             <li><i>C</i><span><b>차량번호 + 휴대전화 뒷자리 4자리</b> — 보증서를 분실해도 차량번호와 시공 시 등록한 휴대전화 뒷자리 4자리로 찾을 수 있습니다. 조회 후 추가 본인확인을 거칩니다.</span></li>
           </ol>
-          <p class="bb-p">조회 및 발급: <a class="bb-link" href="https://warranty.up2youfilm.com" target="_blank" rel="noopener">warranty.up2youfilm.com</a></p>
+          <p class="bb-p">보증서 조회: <a class="bb-link" href="https://warranty.up2youfilm.com" target="_blank" rel="noopener">warranty.up2youfilm.com</a></p>
           <p class="fineprint">※ 보증 기간과 조건은 매장에서 안내합니다. 화면은 보증서 구성을 설명하기 위한 예시입니다.</p>
         </div>
       </div>
@@ -1014,39 +1021,40 @@ main{padding-top:68px}
 
     <article class="panel rmark">
       <div class="phead">
-        <div class="pline"><span class="pnum">02 /</span><h2 class="ptitle">INFORMATION</h2></div>
-        <div class="pkr">정보 입력</div>
+        <div class="pline"><span class="pnum">02 /</span><h2 class="ptitle">QUICK ACCESS</h2></div>
+        <div class="pkr">보증서 조회 · 시공점 접속</div>
         <div class="prule"></div>
       </div>
-      <div class="winfo-grid">
-        <fieldset class="wgrp">
-          <legend>차량 정보</legend>
-          <div class="wfields">
-            <div class="wfield"><label for="wVehNo">차량번호 <i>*</i></label><input id="wVehNo" type="text" autocomplete="off" placeholder="예: 12가 3456"></div>
-            <div class="wfield"><label for="wVehModel">차종 <i>*</i></label><input id="wVehModel" type="text" autocomplete="off" placeholder="예: BMW 5시리즈"></div>
-          </div>
-        </fieldset>
-        <fieldset class="wgrp">
-          <legend>고객 정보</legend>
-          <div class="wfields">
-            <div class="wfield"><label for="wName">고객 이름 <i>*</i></label><input id="wName" type="text" autocomplete="off" placeholder="이름"></div>
-            <div class="wfield"><label for="wPhone">연락처 <i>*</i></label><input id="wPhone" type="tel" autocomplete="off" placeholder="010-0000-0000"></div>
-          </div>
-        </fieldset>
-        <fieldset class="wgrp span2">
-          <legend>시공 정보</legend>
-          <div class="wfields two">
-            <div class="wfield"><label for="wDate">시공일 <i>*</i></label><input id="wDate" type="date"></div>
-            <div class="wfield"><label for="wShop">시공점 <i>*</i></label><input id="wShop" type="text" autocomplete="off" placeholder="예: 업투유 성남본점"></div>
-            <div class="wfield"><label for="wProduct">시공 제품 <i>*</i></label><input id="wProduct" type="text" value="ATOMETAL" readonly></div>
-            <div class="wfield"><label for="wShade">시공 농도 <i>*</i></label><select id="wShade"><option value="">선택</option><option value="33">33</option><option value="23">23</option><option value="13">13</option><option value="05">05</option></select></div>
-          </div>
-        </fieldset>
+      <p class="wq-lead">아래 버튼은 업투유 공식 전자시공보증서 서버로 바로 연결됩니다. <b>고객</b>은 보증서 조회·진위확인으로, <b>시공점</b>은 시공점 로그인 페이지로 이동합니다.</p>
+
+      <div class="wq-group">
+        <div class="wq-label"><i>FOR CUSTOMERS</i><span>보증서 조회</span></div>
+        <div class="wq-grid">
+          <a class="wq-card wq-primary" href="https://warranty.up2youfilm.com/lookup" target="_blank" rel="noopener">
+            <span class="wq-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></svg></span>
+            <span class="wq-txt"><b>보증서 조회하기</b><em>차량번호 + 휴대전화 뒷자리 4자리로 보증서 찾기</em></span>
+            <span class="wq-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="wq-card" href="https://warranty.up2youfilm.com/verify" target="_blank" rel="noopener">
+            <span class="wq-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5.4c0 4.3-2.9 7.9-7 9.6-4.1-1.7-7-5.3-7-9.6V6l7-3z"/><path d="M8.8 12.1l2.3 2.3 4.3-4.5"/></svg></span>
+            <span class="wq-txt"><b>보증서 진위확인</b><em>보증서 번호(UTY-…)로 시공 기록·진위 확인</em></span>
+            <span class="wq-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
-      <p class="winfo-note">※ 시안 검토용 UI 예시 — 실제 입력 항목·동의 절차는 기존 보증서 서버(<a href="https://warranty.up2youfilm.com" target="_blank" rel="noopener">warranty.up2youfilm.com</a>) 기준으로 연동 확정</p>
-      <div class="wcta-wrap">
-        <a class="wcta" href="https://warranty.up2youfilm.com" target="_blank" rel="noopener">보증서 발급하기 <i aria-hidden="true">›</i></a>
+
+      <div class="wq-group">
+        <div class="wq-label"><i>FOR SHOPS</i><span>시공점 접속</span></div>
+        <div class="wq-grid">
+          <a class="wq-card wq-shop" href="https://warranty.up2youfilm.com/login" target="_blank" rel="noopener">
+            <span class="wq-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="9.5" rx="2"/><path d="M8.2 10.5V7.8a3.8 3.8 0 017.6 0v2.7"/><circle cx="12" cy="15.2" r="1.2"/></svg></span>
+            <span class="wq-txt"><b>시공점 로그인</b><em>시공점 계정으로 로그인해 보증서를 관리합니다.</em></span>
+            <span class="wq-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
+
+      <p class="wq-note">실제 보증서 조회·본인확인과 시공점 로그인은 업투유 공식 전자시공보증서 서버(<a href="https://warranty.up2youfilm.com" target="_blank" rel="noopener">warranty.up2youfilm.com</a>)에서 안전하게 진행됩니다.</p>
     </article>
   </div>
 </section>
@@ -1325,7 +1333,7 @@ main{padding-top:68px}
     'brand':          { page: 'page-brand',         nav: 'brand',      title: 'BRAND — 업투유 성남본점 | UP TO YOU FILM' },
     'products':       { page: 'page-products',      nav: 'products',   title: 'PRODUCTS — ATOMETAL | UP TO YOU FILM' },
     'technology':     { page: 'page-technology',    nav: 'technology', title: 'TECHNOLOGY — 업투유 성남본점 | UP TO YOU FILM' },
-    'warranty':       { page: 'page-warranty',      nav: 'warranty',   title: 'WARRANTY — 보증서 발급 | UP TO YOU FILM' },
+    'warranty':       { page: 'page-warranty',      nav: 'warranty',   title: 'WARRANTY — 보증서 조회 | UP TO YOU FILM' },
     'reviews':        { page: 'page-reviews',       nav: 'reviews',    title: 'CUSTOMER REVIEWS — 고객 시공 후기 | UP TO YOU FILM' },
     'review-detail':  { page: 'page-review-detail', nav: 'reviews',    title: 'REVIEW DETAIL — 고객 후기 상세보기 | UP TO YOU FILM' },
     'reviews-write':  { page: 'page-reviews-write', nav: 'reviews',    title: 'WRITE A REVIEW — 후기 작성 | UP TO YOU FILM' },
